@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Environment files
+backend/.env
+frontend/.env
+
+# Database and generated data
+backend/medical_assistant.db
+*.db
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/.vite/
+frontend/dist/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
